@@ -1,0 +1,187 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.box{
+    width: 100px;
+    height: 100px;
+    margin-top: 10px;
+    margin-left: 20px;
+}
+
+
+/* FADE */
+
+@keyframes fade {
+    from{
+        opacity: 0;
+    }
+
+    to{
+        opacity: 1;
+    }
+}
+
+.fade{
+    background-color: red;
+    animation: fade 1s infinite alternate;
+}
+
+
+/* Move */
+
+@keyframes move {
+    from{
+        transform: translateX(0);
+    }
+
+    to{
+        transform: translateX(350px);
+    }
+}
+
+.move{
+    background-color: blue;
+    animation: move 1s infinite alternate;
+}
+
+
+/* Scale */
+
+@keyframes scale {
+    50%{
+        transform: scale(1.5);
+    }
+}
+
+.scale{
+    background-color: green;
+    animation: scale 1s infinite alternate;
+}
+
+
+/* Rotate */
+
+@keyframes rotate {
+    from{
+        transform: rotate(0);
+    }
+
+    to{
+        transform: rotate(360deg);
+    }
+}
+
+.rotate{
+    background-color: yellow;
+    animation: rotate 2s linear infinite;
+}
+
+
+/* Bounce */
+
+@keyframes bounce {
+    0%, 100%{
+        transform: translateY(0);
+    }
+
+    50%{
+        transform: translateY(-50px);
+    }
+}
+
+.bounce{
+    background-color: aqua;
+    animation: bounce 1s infinite;
+}
+
+
+/* Color Change */
+
+@keyframes color {
+    0%{
+        background: rgb(255, 255, 0);
+    }
+
+    25%{
+        background: orange;
+    }
+
+    50%{
+        background: orangered;
+    }
+
+    75%{
+        background: rgb(255, 51, 0);
+    }
+
+    100%{
+        background: red;
+    }
+}
+
+
+.color{
+    animation: color 2s infinite;
+}
+
+
+/* Circle */
+
+@keyframes circle {
+    from{
+        border-radius: 0;
+    }
+
+    to{
+        border-radius: 50%;
+    }
+}
+
+.circle{
+    background-color: skyblue;
+    animation: circle 1s infinite alternate;
+}
+
+
+/* Skew */
+
+@keyframes skew {
+    50%{
+        transform: skew(20deg);
+    }
+}
+
+.skew{
+    background: orange;
+    animation: skew 2s infinite;
+}
+
+
+/* Pulse */
+
+@keyframes pulse {
+    50%{
+        transform: scale(1.2);
+    }
+}
+
+.pulse{
+    background: purple;
+    animation: pulse 1s infinite;
+}
+
+
+/* Shadow */
+
+@keyframes shadow {
+    50%{
+        box-shadow: 0px 0px 10px 5px black;
+    }
+}
+
+.shadow{
+    background: gray;
+    animation: shadow 2s infinite;
+}
